@@ -1,0 +1,42 @@
+﻿<UserControl x:Class="St3r3oWPF.UserControl_Client"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:St3r3oWPF"
+             mc:Ignorable="d" 
+                        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Grid>
+        <StackPanel>
+            <Grid Height="30" VerticalAlignment="Top" Background="#FF69646D">
+
+            </Grid>
+            <TextBlock Text="Administrar Clientes" Margin="5" VerticalAlignment="Center" HorizontalAlignment="Center" FontSize="20" FontWeight="Bold" Foreground="#37474F"/>
+
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <TextBlock Text="Nombre:" Foreground="Black" FontSize="15"/>
+                <TextBox x:Name="txtClientName" Foreground="Black" Width="300" IsEnabled="False"/>
+                <TextBlock Text="Apellido:" Foreground="Black" FontSize="15"/>
+                <TextBox x:Name="txtLastName" Foreground="Black" Width="300" IsEnabled="False"/>
+                <TextBlock Text="NroDocumento:" Foreground="Black" FontSize="15"/>
+                <TextBox x:Name="txtDocumentNumber" Foreground="Black" Width="300" IsEnabled="False"/>
+
+            </StackPanel>
+            <DataGrid x:Name="dgvData2" Margin="5" Height="244" IsReadOnly="True" CanUserAddRows="False" SelectionChanged="dgvData2_SelectionChanged"/>
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <Button x:Name="btnInsert2" Margin="5" Width="95" Content="Insertar" Cursor="Hand" Click="btnInsert2_Click"/>
+                <Button x:Name="btnUpdate2" Margin="5" Width="95" Content="Modificar" Click="btnUpdate2_Click"/>
+                <Button x:Name="btnDelete2" Margin="5" Width="95" Content="Eliminar" Cursor="Hand" Click="btnDelete2_Click"/>
+                <Button x:Name="btnSave2" Margin="5" Width="95" Content="Guardar" IsEnabled="False" Click="btnSave2_Click"/>
+                <Button x:Name="btnCancel2" Margin="5" Width="95" Content="Cancelar" IsEnabled="False" Click="btnCancel2_Click"/>
+            </StackPanel>
+
+            <Label x:Name="lblInfo" Foreground="Blue" FontSize="15" Margin="5" Height="41"/>
+        </StackPanel>
+
+        
+
+            
+    </Grid>
+</UserControl>
